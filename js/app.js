@@ -38,8 +38,11 @@
     el.textContent = cfg.legalEntity;
   });
 
-  // Smooth Scroll Reveal (IntersectionObserver)
+  // Smooth Scroll Reveal (IntersectionObserver — progressive enhancement)
   const revealEls = document.querySelectorAll("[data-reveal]");
+  if ("IntersectionObserver" in window) {
+    document.documentElement.classList.add("js-reveal");
+  }
   if ("IntersectionObserver" in window) {
     const revObs = new IntersectionObserver(
       (entries) => {
@@ -208,16 +211,11 @@
   // Real Lead Submission Helper (Telegram Bot API + Web3Forms Email)
   async function sendLeadPayload(payload) {
     const text =
-      "🚀 Новая заявка с сайта XRocket
-" +
-      "• Имя: " + payload.name + "
-" +
-      "• Контакт: " + payload.contact + "
-" +
-      "• Пакет: " + payload.tariff + "
-" +
-      (payload.details ? "• Детали: " + payload.details + "
-" : "") +
+      "🚀 Новая заявка с сайта XRocket\n" +
+      "• Имя: " + payload.name + "\n" +
+      "• Контакт: " + payload.contact + "\n" +
+      "• Пакет: " + payload.tariff + "\n" +
+      (payload.details ? "• Детали: " + payload.details + "\n" : "") +
       "• Способ оплаты: " + (currentPayMode === "cash" ? "Наличный расчёт" : "Безнал +7%");
 
     let sentAnywhere = false;
@@ -359,16 +357,11 @@
         document.getElementById("quizResultPrice").textContent = state.tariffPrice;
         document.getElementById("quizResultUnit").textContent = state.tariffUnit;
         const summary =
-          "Здравствуйте! Прошёл(а) расчёт на сайте XRocket.
-" +
-          "• Ниша: " + finalNiche + "
-" +
-          "• Пакет: " + state.tariffLabel + "
-" +
-          "• Площадки: " + state.platforms.join(", ") + "
-" +
-          "• Главная задача: " + state.blocker + "
-" +
+          "Здравствуйте! Прошёл(а) расчёт на сайте XRocket.\n" +
+          "• Ниша: " + finalNiche + "\n" +
+          "• Пакет: " + state.tariffLabel + "\n" +
+          "• Площадки: " + state.platforms.join(", ") + "\n" +
+          "• Главная задача: " + state.blocker + "\n" +
           "Хочу обсудить запуск.";
         document.getElementById("quizSendTg").setAttribute("href", buildTgUrl(summary));
       }
