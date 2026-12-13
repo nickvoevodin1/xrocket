@@ -3,11 +3,11 @@
  */
 window.XROCKET_CONFIG = {
   // Личный Telegram для прямых кнопок и резервной отправки (без @)
-  tgUsername: "xrocket_manager",
+  tgUsername: "Tupikov_A",
 
   // === РЕАЛЬНАЯ ОТПРАВКА ЗАЯВОК В TELEGRAM ===
   // 1. Создайте бота через @BotFather и вставьте токен сюда:
-  tgBotToken: "",
+  tgBotToken: "9058022045:AAFVrwI_w6otJg6vNeQwQOiZrvn0LvntmXU",
   // 2. Узнайте свой Chat ID через @userinfobot и вставьте сюда:
   tgChatId: "",
 
