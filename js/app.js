@@ -432,4 +432,13 @@
       document.body.classList.toggle("has-sticky-cta", visible);
     }, { threshold: 0.1 }).observe(heroSection);
   }
+
+  // Interactive Apple/Linear-style subtle cursor spotlight on glass cards
+  document.querySelectorAll(".glass-panel").forEach((card) => {
+    card.addEventListener("pointermove", (e) => {
+      const rect = card.getBoundingClientRect();
+      card.style.setProperty("--mx", (e.clientX - rect.left) + "px");
+      card.style.setProperty("--my", (e.clientY - rect.top) + "px");
+    });
+  });
 })();
