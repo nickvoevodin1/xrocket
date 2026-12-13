@@ -7,14 +7,14 @@ window.XROCKET_CONFIG = {
 
   // === РЕАЛЬНАЯ ОТПРАВКА ЗАЯВОК В TELEGRAM ===
   // 1. Вставьте токен бота от @BotFather:
-  tgBotToken: "",
+  tgBotToken: "9058022045:AAFVrwI_w6otJg6vNeQwQOiZrvn0LvntmXU",
   // 2. Ваш Chat ID (уже заполнен):
   tgChatId: "1317386923",
 
   // === РЕАЛЬНАЯ ОТПРАВКА ЗАЯВОК НА ПОЧТУ (ip_artemtupikov19@bk.ru) ===
   // Бесплатный ключ: зайдите на https://web3forms.com,
   // укажите ip_artemtupikov19@bk.ru и вставьте полученный Access Key сюда:
-  web3formsKey: "",
+  web3formsKey: "e6e98d54-4284-49de-b702-16751e51b85b",
 
   // Контакты и реквизиты
   phoneDisplay: "+7 (916) 472-65-80",
