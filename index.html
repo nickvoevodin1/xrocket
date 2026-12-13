@@ -22,7 +22,9 @@
     <div class="ambient-orb ambient-orb--crimson"></div>
     <div class="ambient-orb ambient-orb--slate"></div>
     <div class="ambient-orb ambient-orb--center"></div>
+    <div class="ambient-beam"></div>
     <div class="ambient-grid"></div>
+    <div class="ambient-noise"></div>
   </div>
 
   <!-- Header -->
@@ -93,11 +95,18 @@
         </div>
 
         <div class="hero-stage" data-reveal data-reveal-delay="2">
+          <div class="hero-rings" aria-hidden="true">
+            <div class="hero-ring"></div>
+            <div class="hero-ring hero-ring--inner"></div>
+            <div class="hero-ring hero-ring--glow"></div>
+          </div>
+
           <div class="float-badge float-badge--left" aria-hidden="true">
             <span class="float-badge-icon">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/></svg>
             </span>
-            <span>AI-голос и мимика</span>
+            <span>AI-голос</span>
+            <span class="wave-bars"><span></span><span></span><span></span><span></span></span>
           </div>
 
           <div class="float-badge float-badge--right" aria-hidden="true">
@@ -134,10 +143,15 @@
 
     <!-- 2. Problems -->
     <section class="band" id="problems">
+      <div class="section-glow section-glow--left" aria-hidden="true"></div>
       <div class="container problems-layout">
         <div class="problems-sticky" data-reveal>
           <h2>Проблемы, с которыми вы сталкиваетесь — мы решаем</h2>
           <p>Берём на себя весь цикл видеопроизводства, чтобы контент выходил регулярно, а собственник не выпадал из операционной работы.</p>
+          <div class="studio-note-card">
+            <div class="studio-note-title">Экономия до 40 часов в месяц</div>
+            <p>Вместо аренды студии, репетиций и пересъёмок — готовый пакет роликов с вашим цифровым двойником.</p>
+          </div>
         </div>
 
         <ul class="problems-list">
@@ -192,6 +206,7 @@
 
     <!-- 3. Cases (5 AI-Avatar Videos) -->
     <section class="band" id="cases">
+      <div class="section-glow section-glow--right" aria-hidden="true"></div>
       <div class="container">
         <div class="cases-head-row" data-reveal>
           <div class="band-header">
@@ -320,7 +335,9 @@
           <p>От вас не требуется съёмочных дней, студий и сложной подготовки. Достаточно трёх простых шагов на старте:</p>
         </div>
 
-        <div class="fast-start-grid">
+        <div class="fast-start-wrap">
+          <div class="fast-start-beam" aria-hidden="true"></div>
+          <div class="fast-start-grid">
           <article class="fast-card glass-panel" data-reveal data-reveal-delay="1">
             <div class="fast-card-top">
               <span class="fast-icon" aria-hidden="true">
@@ -353,6 +370,8 @@
             <h3>Запишите голосовое на 2–3 минуты</h3>
             <p>Обычного голосового сообщения достаточно, чтобы точно воссоздать тембр, дикцию и живые интонации.</p>
           </article>
+        </div>
+
         </div>
 
         <div class="fast-summary-bar" data-reveal data-reveal-delay="2">
@@ -416,6 +435,7 @@
 
     <!-- 7. Pricing (Updated exact prices + Cash/Non-cash +7% toggle) -->
     <section class="band" id="pricing">
+      <div class="section-glow section-glow--left" aria-hidden="true"></div>
       <div class="container">
         <div class="pricing-top-row" data-reveal>
           <div class="band-header">
