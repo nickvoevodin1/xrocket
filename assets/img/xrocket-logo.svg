@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 40" fill="none" aria-label="XRocket">
+  <path d="M4 34L17.5 19.5L6.5 6H15.5L22.5 15L31.5 6H38.5L26 19.5L38 34H29L21.5 24.5L12.5 34H4Z" fill="#E50914"/>
+  <path d="M31 6L41 2L36 12L31 6Z" fill="#FFFFFF"/>
+  <text x="46" y="25" fill="#F5F5F7" font-family="Unbounded, Manrope, sans-serif" font-weight="700" font-size="21" letter-spacing="-0.5">Rocket</text>
+  <text x="47" y="36" fill="#9898A6" font-family="Manrope, sans-serif" font-weight="500" font-size="8.5" letter-spacing="2.4">AI-АВАТАРЫ</text>
+</svg>

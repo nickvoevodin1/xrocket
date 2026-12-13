@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XRocket — ИИ-аватары для бизнеса под ключ</title>
+  <meta name="description" content="Создадим цифрового ИИ-аватара и запустим регулярный выпуск Reels, Shorts и VK Клипов для вашего бизнеса. 20–50 готовых роликов под ключ без съёмок.">
+  <meta property="og:title" content="XRocket — ИИ-аватары для бизнеса под ключ">
+  <meta property="og:description" content="Полный цикл создания коротких видео с ИИ-аватаром без съёмок, камер и участия сотрудников.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/posters/case-realty.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Unbounded:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Ambient Cinema Depth Background -->
+  <div class="ambient-stage" aria-hidden="true">
+    <div class="ambient-orb ambient-orb--crimson"></div>
+    <div class="ambient-orb ambient-orb--slate"></div>
+    <div class="ambient-orb ambient-orb--center"></div>
+    <div class="ambient-grid"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="XRocket — на главную">
+        <img src="assets/img/xrocket-logo.svg" alt="XRocket AI-аватары" width="168" height="32">
+      </a>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#cases">Примеры работ</a>
+        <a href="#fast-start">Быстрый старт</a>
+        <a href="#process">Как работаем</a>
+        <a href="#pricing">Тарифы</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#" class="tg-link" data-tg-text="Здравствуйте! Хочу обсудить создание ИИ-аватара для бизнеса.">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 3.6c.3-1.2-.8-2.1-1.9-1.7L2.6 8.8c-1.2.5-1.1 2.2.1 2.6l4.4 1.4 1.7 5.4c.3 1 1.6 1.3 2.4.6l2.5-2.2 4.6 3.4c1 .7 2.4.2 2.7-1l.9-15.4zM9.4 13.7l8.2-6.4-6.4 7.7-.4 2.7-1.4-4z"/></svg>
+          Telegram
+        </a>
+        <button type="button" class="btn btn-primary btn-sm" data-open-quiz>Рассчитать стоимость</button>
+        <button type="button" class="burger-btn" id="burgerBtn" aria-label="Открыть меню" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="Мобильное меню">
+    <a href="#cases">Примеры работ</a>
+    <a href="#fast-start">Быстрый старт</a>
+    <a href="#process">Как работаем</a>
+    <a href="#pricing">Тарифы</a>
+    <a href="#faq">Частые вопросы</a>
+    <a href="#request">Оставить заявку</a>
+  </div>
+
+  <main id="top">
+    <!-- 1. Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div data-reveal>
+          <h1>Пока вы думаете, что снимать, ваши конкуренты уже захватывают внимание клиентов.</h1>
+          <p class="hero-sub">Создадим цифрового ИИ-аватара и запустим регулярный выпуск продающих Reels, Shorts и VK Клипов для вашего бизнеса. Полный цикл продакшна — без съёмок, камер и участия сотрудников.</p>
+
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" data-open-quiz>Рассчитать стоимость</button>
+            <a href="#cases" class="btn btn-secondary">Смотреть кейсы</a>
+          </div>
+
+          <div class="hero-facts">
+            <div>
+              <div class="hero-fact-value tabular">От 5 300 ₽</div>
+              <div class="hero-fact-label">за готовый ролик под ключ</div>
+            </div>
+            <div>
+              <div class="hero-fact-value">Аватар включён</div>
+              <div class="hero-fact-label">обучение и настройка без доплат</div>
+            </div>
+            <div>
+              <div class="hero-fact-value">0 съёмочных дней</div>
+              <div class="hero-fact-label">от вас только фото и голос 2–3 мин</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stage" data-reveal data-reveal-delay="2">
+          <div class="float-badge float-badge--left" aria-hidden="true">
+            <span class="float-badge-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/></svg>
+            </span>
+            <span>AI-голос и мимика</span>
+          </div>
+
+          <div class="float-badge float-badge--right" aria-hidden="true">
+            <span class="float-badge-icon">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </span>
+            <span>B-roll и моушн под ключ</span>
+          </div>
+
+          <div class="viewfinder-frame">
+            <div class="vf-hud">
+              <span class="rec-indicator"><span class="rec-dot" aria-hidden="true"></span> ИИ-аватар в кадре</span>
+              <span class="tabular">1080×1920</span>
+            </div>
+
+            <div class="video-shell">
+              <video playsinline preload="metadata" poster="assets/posters/case-realty.jpg" src="assets/video/case-realty.mp4"></video>
+              <button type="button" class="video-overlay-play" aria-label="Смотреть пример кейса со звуком">
+                <span class="play-circle">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="7,4 20,12 7,20"/></svg>
+                </span>
+              </button>
+              <div class="video-fallback-toast">Добавьте сжатый файл <strong>assets/video/case-realty.mp4</strong></div>
+              <div class="video-controls">
+                <button type="button" class="vc-btn" data-vc-play aria-label="Воспроизвести"></button>
+                <div class="vc-progress"><div class="vc-progress-bar"></div></div>
+                <button type="button" class="vc-btn" data-vc-mute aria-label="Звук"></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Problems -->
+    <section class="band" id="problems">
+      <div class="container problems-layout">
+        <div class="problems-sticky" data-reveal>
+          <h2>Проблемы, с которыми вы сталкиваетесь — мы решаем</h2>
+          <p>Берём на себя весь цикл видеопроизводства, чтобы контент выходил регулярно, а собственник не выпадал из операционной работы.</p>
+        </div>
+
+        <ul class="problems-list">
+          <li class="problem-row glass-panel" data-reveal data-reveal-delay="1">
+            <span class="problem-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </span>
+            <div>
+              <h3>Нет времени на постоянные съёмки</h3>
+              <p>Не нужно бронировать студии, выставлять свет и выделять по целому дню каждый месяц на запись роликов.</p>
+            </div>
+          </li>
+          <li class="problem-row glass-panel" data-reveal data-reveal-delay="1">
+            <span class="problem-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/></svg>
+            </span>
+            <div>
+              <h3>Не знаете, о чём снимать</h3>
+              <p>Мы сами изучаем вашу нишу, формируем контент-план и пишем сценарии с сильными хуками и призывами к действию.</p>
+            </div>
+          </li>
+          <li class="problem-row glass-panel" data-reveal data-reveal-delay="2">
+            <span class="problem-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>
+            </span>
+            <div>
+              <h3>Не хотите сниматься самостоятельно</h3>
+              <p>Цифровой двойник уверенно держится в кадре, не устаёт на десятом дубле и точно передаёт нужные интонации.</p>
+            </div>
+          </li>
+          <li class="problem-row glass-panel" data-reveal data-reveal-delay="2">
+            <span class="problem-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </span>
+            <div>
+              <h3>Не получается вести контент регулярно</h3>
+              <p>Вы получаете готовый пакет из 20–50 смонтированных видео, которого хватает на стабильные публикации без провалов.</p>
+            </div>
+          </li>
+          <li class="problem-row glass-panel" data-reveal data-reveal-delay="3">
+            <span class="problem-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </span>
+            <div>
+              <h3>Нет собственной команды продакшна</h3>
+              <p>Заменяем сценариста, оператора, режиссёра и моушн-дизайнера одним подрядчиком с понятной сметой.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. Cases (5 AI-Avatar Videos) -->
+    <section class="band" id="cases">
+      <div class="container">
+        <div class="cases-head-row" data-reveal>
+          <div class="band-header">
+            <h2>Что мы создаём</h2>
+            <p>Полноценный коммерческий монтаж с перебивками, 3D и моушн-графикой, субтитрами и хуками в первые 3 секунды — отличить от студийной съёмки практически невозможно.</p>
+          </div>
+          <div class="carousel-controls">
+            <button type="button" class="carousel-btn" id="casesPrev" aria-label="Предыдущие кейсы">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <button type="button" class="carousel-btn" id="casesNext" aria-label="Следующие кейсы">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="cases-track" id="casesTrack" data-reveal data-reveal-delay="1">
+          <!-- Case 1: Realty -->
+          <article class="case-item">
+            <div class="video-shell">
+              <video playsinline preload="metadata" poster="assets/posters/case-realty.jpg" src="assets/video/case-realty.mp4"></video>
+              <button type="button" class="video-overlay-play" aria-label="Воспроизвести кейс Недвижимость">
+                <span class="play-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="7,4 20,12 7,20"/></svg></span>
+              </button>
+              <div class="video-fallback-toast">Добавьте файл <strong>assets/video/case-realty.mp4</strong></div>
+              <div class="video-controls">
+                <button type="button" class="vc-btn" data-vc-play aria-label="Воспроизвести"></button>
+                <div class="vc-progress"><div class="vc-progress-bar"></div></div>
+                <button type="button" class="vc-btn" data-vc-mute aria-label="Звук"></button>
+              </div>
+            </div>
+            <div>
+              <div class="case-niche">Недвижимость</div>
+              <p class="case-desc">Подкаст-свет, B-roll врезки, кинетическая типографика и лид-магнитный призыв в комментарии.</p>
+            </div>
+          </article>
+
+          <!-- Case 2: EdTech (New) -->
+          <article class="case-item">
+            <div class="video-shell">
+              <video playsinline preload="metadata" poster="assets/posters/case-edtech.jpg" src="assets/video/case-edtech.mp4"></video>
+              <button type="button" class="video-overlay-play" aria-label="Воспроизвести кейс Онлайн-образование">
+                <span class="play-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="7,4 20,12 7,20"/></svg></span>
+              </button>
+              <div class="video-fallback-toast">Добавьте файл <strong>assets/video/case-edtech.mp4</strong></div>
+              <div class="video-controls">
+                <button type="button" class="vc-btn" data-vc-play aria-label="Воспроизвести"></button>
+                <div class="vc-progress"><div class="vc-progress-bar"></div></div>
+                <button type="button" class="vc-btn" data-vc-mute aria-label="Звук"></button>
+              </div>
+            </div>
+            <div>
+              <div class="case-niche">Онлайн-образование</div>
+              <p class="case-desc">Экспертный ролик для олимпиадной школы: сильный оффер для родителей, графика и перевод в бота.</p>
+            </div>
+          </article>
+
+          <!-- Case 3: Heavy Machinery / B2B (New) -->
+          <article class="case-item">
+            <div class="video-shell">
+              <video playsinline preload="metadata" poster="assets/posters/case-machinery.jpg" src="assets/video/case-machinery.mp4"></video>
+              <button type="button" class="video-overlay-play" aria-label="Воспроизвести кейс Спецтехника и B2B">
+                <span class="play-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="7,4 20,12 7,20"/></svg></span>
+              </button>
+              <div class="video-fallback-toast">Добавьте файл <strong>assets/video/case-machinery.mp4</strong></div>
+              <div class="video-controls">
+                <button type="button" class="vc-btn" data-vc-play aria-label="Воспроизвести"></button>
+                <div class="vc-progress"><div class="vc-progress-bar"></div></div>
+                <button type="button" class="vc-btn" data-vc-mute aria-label="Звук"></button>
+              </div>
+            </div>
+            <div>
+              <div class="case-niche">Спецтехника и B2B</div>
+              <p class="case-desc">Уличная локация, разбор 3 ошибок при покупке техники, динамичные субтитры и CTA на чек-лист.</p>
+            </div>
+          </article>
+
+          <!-- Case 4: Law -->
+          <article class="case-item">
+            <div class="video-shell">
+              <video playsinline preload="metadata" poster="assets/posters/case-law.jpg" src="assets/video/case-law.mp4"></video>
+              <button type="button" class="video-overlay-play" aria-label="Воспроизвести кейс Юриспруденция">
+                <span class="play-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="7,4 20,12 7,20"/></svg></span>
+              </button>
+              <div class="video-fallback-toast">Добавьте файл <strong>assets/video/case-law.mp4</strong></div>
+              <div class="video-controls">
+                <button type="button" class="vc-btn" data-vc-play aria-label="Воспроизвести"></button>
+                <div class="vc-progress"><div class="vc-progress-bar"></div></div>
+                <button type="button" class="vc-btn" data-vc-mute aria-label="Звук"></button>
+              </div>
+            </div>
+            <div>
+              <div class="case-niche">Юриспруденция</div>
+              <p class="case-desc">Тёмная студийная подача, жёсткий хук в первые 3 секунды, перебивки с документами и перевод в директ.</p>
+            </div>
+          </article>
+
+          <!-- Case 5: Dental / Medicine -->
+          <article class="case-item">
+            <div class="video-shell">
+              <video playsinline preload="metadata" poster="assets/posters/case-dental.jpg" src="assets/video/case-dental.mp4"></video>
+              <button type="button" class="video-overlay-play" aria-label="Воспроизвести кейс Медицина и стоматология">
+                <span class="play-circle"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="7,4 20,12 7,20"/></svg></span>
+              </button>
+              <div class="video-fallback-toast">Добавьте файл <strong>assets/video/case-dental.mp4</strong></div>
+              <div class="video-controls">
+                <button type="button" class="vc-btn" data-vc-play aria-label="Воспроизвести"></button>
+                <div class="vc-progress"><div class="vc-progress-bar"></div></div>
+                <button type="button" class="vc-btn" data-vc-mute aria-label="Звук"></button>
+              </div>
+            </div>
+            <div>
+              <div class="case-niche">Медицина и стоматология</div>
+              <p class="case-desc">Светлый формат клиники, 3D-анимации и предметные врезки в кадр для экспертных подборок.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. NEW BLOCK: Создать контент с XRocket — быстро! -->
+    <section class="band" id="fast-start">
+      <div class="container">
+        <div class="band-header" data-reveal>
+          <h2>Создать контент с XRocket — быстро!</h2>
+          <p>От вас не требуется съёмочных дней, студий и сложной подготовки. Достаточно трёх простых шагов на старте:</p>
+        </div>
+
+        <div class="fast-start-grid">
+          <article class="fast-card glass-panel" data-reveal data-reveal-delay="1">
+            <div class="fast-card-top">
+              <span class="fast-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              </span>
+              <span class="fast-num tabular">01</span>
+            </div>
+            <h3>Заполните бриф</h3>
+            <p>Расскажите о вашем продукте, целевой аудитории и задачах — мы сами предложим темы и форматы роликов.</p>
+          </article>
+
+          <article class="fast-card glass-panel" data-reveal data-reveal-delay="2">
+            <div class="fast-card-top">
+              <span class="fast-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              </span>
+              <span class="fast-num tabular">02</span>
+            </div>
+            <h3>Отправьте фотографии автора</h3>
+            <p>Пришлите фотографии человека, которого хотите сделать лицом и автором вашего видеоконтента.</p>
+          </article>
+
+          <article class="fast-card glass-panel" data-reveal data-reveal-delay="3">
+            <div class="fast-card-top">
+              <span class="fast-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+              </span>
+              <span class="fast-num tabular">03</span>
+            </div>
+            <h3>Запишите голосовое на 2–3 минуты</h3>
+            <p>Обычного голосового сообщения достаточно, чтобы точно воссоздать тембр, дикцию и живые интонации.</p>
+          </article>
+        </div>
+
+        <div class="fast-summary-bar" data-reveal data-reveal-delay="2">
+          <p>Всё! Дальше вы участвуете только на стадии согласования готового контента.</p>
+          <a href="#request" class="btn btn-primary btn-sm">Запустить проект</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Process (6 steps) -->
+    <section class="band" id="process">
+      <div class="container">
+        <div class="band-header" data-reveal>
+          <h2>Производство контента под ключ</h2>
+          <p>Вы получаете готовую систему создания видеоконтента для вашего бизнеса — от разработки тем до рекомендаций по публикации.</p>
+        </div>
+
+        <div class="process-grid">
+          <div class="process-step glass-panel" data-reveal data-reveal-delay="1"><span class="step-num tabular">01</span><h3>Разработка идей и тематик</h3><p>Подбираем темы под ваш продукт, боли клиентов и логику рекомендательных алгоритмов.</p></div>
+          <div class="process-step glass-panel" data-reveal data-reveal-delay="2"><span class="step-num tabular">02</span><h3>Подготовка сценариев</h3><p>Прописываем хуки в первые 1–3 секунды, структуру удержания и понятный призыв к действию.</p></div>
+          <div class="process-step glass-panel" data-reveal data-reveal-delay="3"><span class="step-num tabular">03</span><h3>Создание и настройка ИИ-аватара</h3><p>Обучаем вашего цифрового двойника с естественной речью и мимикой — это уже входит в стоимость пакета.</p></div>
+          <div class="process-step glass-panel" data-reveal data-reveal-delay="1"><span class="step-num tabular">04</span><h3>Генерация видеороликов</h3><p>Синтезируем весь объём видео по утверждённым сценариям в стабильном студийном качестве.</p></div>
+          <div class="process-step glass-panel" data-reveal data-reveal-delay="2"><span class="step-num tabular">05</span><h3>Монтаж, обработка и оформление</h3><p>Добавляем B-roll, моушн-графику, динамичные субтитры, цветокоррекцию и саунд-дизайн.</p></div>
+          <div class="process-step glass-panel" data-reveal data-reveal-delay="3"><span class="step-num tabular">06</span><h3>Передача видео и гайд по публикациям</h3><p>Отдаём готовые файлы 1080×1920 и даём рекомендации по публикации под алгоритмы 2026 года.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Methodology 2026 + PDF Guide -->
+    <section class="band" id="methodology">
+      <div class="container method-layout">
+        <div data-reveal>
+          <h2>Делаем контент под алгоритмы 2026 года</h2>
+          <p style="margin-top:16px; max-width:56ch;">Алгоритмы коротких видео работают по графу интересов, а не подписок. Поэтому каждый ролик мы собираем как инструмент удержания внимания, а не просто «говорящую голову».</p>
+
+          <div class="method-list">
+            <div class="method-item glass-panel"><h3>Хук в первые 1–3 секунды</h3><p>Убираем затянутые интро и сразу заходим с острого тезиса или сильного кадра, чтобы ролик не свайпнули.</p></div>
+            <div class="method-item glass-panel"><h3>Динамика и субтитры</h3><p>Оптимальная длина 15–60 секунд, чистая картинка 1080×1920 и субтитры для удержания и индексации речи.</p></div>
+            <div class="method-item glass-panel"><h3>Досмотры и пересылки</h3><p>Выстраиваем сценарии под главные сигналы взлёта: Completion Rate, Shares, Saves и повторные просмотры.</p></div>
+            <div class="method-item glass-panel"><h3>Безопасная публикация</h3><p>Передаём инструкцию по Trial Reels, правилу 72 часов и актуальным требованиям AI-маркировки 2026 года.</p></div>
+          </div>
+        </div>
+
+        <aside class="guide-preview-card glass-panel" data-reveal data-reveal-delay="2">
+          <div class="guide-doc-sheet">
+            <div class="guide-doc-brand">XRocket • PDF-методичка (2026)</div>
+            <div class="guide-doc-title">Памятка по Reels 2026</div>
+            <ul class="guide-doc-points">
+              <li>Структура ролика и хуки первых 3 секунд</li>
+              <li>Запуск через Trial Reels и правило 72 часов</li>
+              <li>Протокол AI-маркировки от декабря 2026 года</li>
+              <li>Таблица сигналов для выхода в рекомендации</li>
+            </ul>
+          </div>
+          <h3>Получите памятку бесплатно после расчёта</h3>
+          <p>Ответьте на 4 коротких вопроса за 30 секунд — сразу увидите стоимость пакета и сможете скачать PDF-памятку.</p>
+          <button type="button" class="btn btn-primary" style="width:100%;" data-open-quiz>Пройти расчёт и забрать PDF</button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 7. Pricing (Updated exact prices + Cash/Non-cash +7% toggle) -->
+    <section class="band" id="pricing">
+      <div class="container">
+        <div class="pricing-top-row" data-reveal>
+          <div class="band-header">
+            <h2>Прозрачные пакеты под ключ</h2>
+            <p>Создание и настройка ИИ-аватара, сценарии, полный монтаж с графикой и рекомендации по публикациям уже включены в стоимость.</p>
+          </div>
+
+          <div class="pay-toggle" role="tablist" aria-label="Способ оплаты">
+            <button type="button" class="pay-toggle-btn is-active" data-pay-mode="cash">За наличный расчёт</button>
+            <button type="button" class="pay-toggle-btn" data-pay-mode="noncash">Безнал +7%</button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="tariff-card glass-panel" data-reveal data-reveal-delay="1" data-volume="20 видео" data-cash="130 000 ₽" data-noncash="139 000 ₽">
+            <div>
+              <span class="tariff-tag" style="visibility:hidden;">Старт</span>
+              <div class="tariff-volume tabular">20 видео</div>
+              <div class="tariff-price tabular">130 000 ₽</div>
+              <div class="tariff-pay-note">За наличный расчёт</div>
+              <div class="tariff-alt-price tabular">Безнал +7% — 139 000 ₽</div>
+              <ul class="tariff-features">
+                <li>Разработка тем и сценариев</li>
+                <li>Создание и настройка ИИ-аватара</li>
+                <li>Полный монтаж: B-roll, графика, субтитры</li>
+                <li>Рекомендации по публикациям</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-ghost" data-select-tariff data-tariff-value="20 видео (130 000 ₽ / безнал 139 000 ₽)">Выбрать 20 видео</button>
+          </article>
+
+          <article class="tariff-card glass-panel tariff-card--featured" data-reveal data-reveal-delay="2" data-volume="30 видео" data-cash="180 000 ₽" data-noncash="193 500 ₽">
+            <div>
+              <span class="tariff-tag">Оптимальный выбор</span>
+              <div class="tariff-volume tabular">30 видео</div>
+              <div class="tariff-price tabular">180 000 ₽</div>
+              <div class="tariff-pay-note">За наличный расчёт</div>
+              <div class="tariff-alt-price tabular">Безнал +7% — 193 500 ₽</div>
+              <ul class="tariff-features">
+                <li>Разработка тем и сценариев</li>
+                <li>Создание и настройка ИИ-аватара</li>
+                <li>Полный монтаж: B-roll, графика, субтитры</li>
+                <li>Рекомендации по публикациям</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-primary" data-select-tariff data-tariff-value="30 видео (180 000 ₽ / безнал 193 500 ₽)">Выбрать 30 видео</button>
+          </article>
+
+          <article class="tariff-card glass-panel" data-reveal data-reveal-delay="3" data-volume="40 видео" data-cash="220 000 ₽" data-noncash="236 500 ₽">
+            <div>
+              <span class="tariff-tag" style="visibility:hidden;">Рост</span>
+              <div class="tariff-volume tabular">40 видео</div>
+              <div class="tariff-price tabular">220 000 ₽</div>
+              <div class="tariff-pay-note">За наличный расчёт</div>
+              <div class="tariff-alt-price tabular">Безнал +7% — 236 500 ₽</div>
+              <ul class="tariff-features">
+                <li>Разработка тем и сценариев</li>
+                <li>Создание и настройка ИИ-аватара</li>
+                <li>Полный монтаж: B-roll, графика, субтитры</li>
+                <li>Рекомендации по публикациям</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-ghost" data-select-tariff data-tariff-value="40 видео (220 000 ₽ / безнал 236 500 ₽)">Выбрать 40 видео</button>
+          </article>
+
+          <article class="tariff-card glass-panel" data-reveal data-reveal-delay="4" data-volume="50 видео" data-cash="265 000 ₽" data-noncash="285 000 ₽">
+            <div>
+              <span class="tariff-tag">Максимум выгоды</span>
+              <div class="tariff-volume tabular">50 видео</div>
+              <div class="tariff-price tabular">265 000 ₽</div>
+              <div class="tariff-pay-note">За наличный расчёт</div>
+              <div class="tariff-alt-price tabular">Безнал +7% — 285 000 ₽</div>
+              <ul class="tariff-features">
+                <li>Разработка тем и сценариев</li>
+                <li>Создание и настройка ИИ-аватара</li>
+                <li>Полный монтаж: B-roll, графика, субтитры</li>
+                <li>Рекомендации по публикациям</li>
+              </ul>
+            </div>
+            <button type="button" class="btn btn-ghost" data-select-tariff data-tariff-value="50 видео (265 000 ₽ / безнал 285 000 ₽)">Выбрать 50 видео</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FAQ -->
+    <section class="band" id="faq">
+      <div class="container">
+        <div class="band-header" data-reveal>
+          <h2>Частые вопросы</h2>
+        </div>
+        <div class="faq-list" data-reveal data-reveal-delay="1">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true"><span>Создание ИИ-аватара оплачивается отдельно?</span><span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-panel">Нет, обучение и настройка вашего цифрового двойника уже включены в стоимость выбранного пакета. Повторные пакеты идут по той же тарифной сетке.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false"><span>Что нужно от меня для старта?</span><span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-panel">Всего 3 шага: заполнить короткий бриф, отправить фотографии человека, который станет автором, и записать голосовое сообщение на 2–3 минуты. Дальше вы участвуете только на согласовании готового контента.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false"><span>Что именно входит в монтаж роликов?</span><span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-panel">Полный цикл коммерческого продакшна: динамичная нарезка, тематические перебивки (B-roll), моушн-графика, визуальные акценты, субтитры и саунд-дизайн. Это не просто статичная «говорящая голова».</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false"><span>Для каких ниш подходят ИИ-аватары?</span><span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-panel">Работаем с любыми бизнес-нишами в РФ: недвижимость, онлайн-образование, спецтехника и B2B, юриспруденция, медицина, консалтинг и локальный бизнес.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false"><span>Есть ли тестовый ролик или мини-пакет?</span><span class="faq-icon" aria-hidden="true"></span></button>
+            <div class="faq-panel">Разовые тестовые ролики мы не делаем, так как короткий видеоконтент работает на регулярности и объёме публикаций. Минимальный пакет — 20 готовых видео под ключ за 130 000 ₽.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Real Lead Form (Telegram + Email) -->
+    <section class="lead-section" id="request">
+      <div class="container">
+        <div class="lead-grid glass-panel" data-reveal>
+          <div class="lead-copy">
+            <h2>Оставьте заявку на запуск</h2>
+            <p>Заполните форму — заявка мгновенно придёт нам в Telegram и на почту. Обсудим вашу нишу, покажем релевантные примеры и наметим план запуска.</p>
+
+            <div class="lead-direct-links">
+              <a href="tel:+79164726580" data-config-phone>+7 (916) 472-65-80</a>
+              <a href="mailto:ip_artemtupikov19@bk.ru" data-config-email>ip_artemtupikov19@bk.ru</a>
+              <a href="#" data-tg-text="Здравствуйте! Хочу обсудить запуск ИИ-аватара XRocket.">Написать напрямую в Telegram →</a>
+            </div>
+          </div>
+
+          <form class="lead-form" id="leadForm">
+            <div class="form-row-2">
+              <div class="form-field">
+                <label for="leadName">Ваше имя</label>
+                <input type="text" id="leadName" class="form-input" placeholder="Александр" required>
+              </div>
+              <div class="form-field">
+                <label for="leadContact">Телефон или Telegram</label>
+                <input type="text" id="leadContact" class="form-input" placeholder="+7 (999) 000-00-00 или @nick" required>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="leadTariff">Интересующий пакет</label>
+              <select id="leadTariff" class="form-select">
+                <option value="20 видео (130 000 ₽ / безнал 139 000 ₽)">20 видео — 130 000 ₽ (безнал 139 000 ₽)</option>
+                <option value="30 видео (180 000 ₽ / безнал 193 500 ₽)" selected>30 видео — 180 000 ₽ (безнал 193 500 ₽)</option>
+                <option value="40 видео (220 000 ₽ / безнал 236 500 ₽)">40 видео — 220 000 ₽ (безнал 236 500 ₽)</option>
+                <option value="50 видео (265 000 ₽ / безнал 285 000 ₽)">50 видео — 265 000 ₽ (безнал 285 000 ₽)</option>
+                <option value="Нужна консультация по объёму">Нужна консультация по выбору пакета</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="leadComment">Ниша или комментарий (необязательно)</label>
+              <input type="text" id="leadComment" class="form-input" placeholder="Например: недвижимость, хотим запуск на 30 роликов">
+            </div>
+
+            <button type="submit" class="btn btn-primary" id="leadSubmitBtn">Отправить заявку</button>
+            <div class="form-status" id="leadFormStatus" role="status" aria-live="polite"></div>
+
+            <p class="form-consent">Нажимая кнопку, вы соглашаетесь с <button type="button" data-open-privacy>Политикой конфиденциальности</button>.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <img src="assets/img/xrocket-logo.svg" alt="XRocket" width="156" height="30" style="margin-bottom:14px;">
+          <p style="font-size:0.9rem; max-width:34ch;">Создаём контент с ИИ-аватаром под ключ для вашего бизнеса.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Навигация</h4>
+          <ul class="footer-links">
+            <li><a href="#cases">Примеры работ</a></li>
+            <li><a href="#fast-start">Быстрый старт</a></li>
+            <li><a href="#process">Как работаем</a></li>
+            <li><a href="#pricing">Тарифы</a></li>
+            <li><a href="#faq">Частые вопросы</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Контакты</h4>
+          <ul class="footer-links">
+            <li><a href="#" data-tg-text="Здравствуйте! Пишу с сайта XRocket.">Написать в Telegram</a></li>
+            <li><a href="tel:+79164726580" data-config-phone>+7 (916) 472-65-80</a></li>
+            <li><a href="mailto:ip_artemtupikov19@bk.ru" data-config-email>ip_artemtupikov19@bk.ru</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-row">
+          <span data-config-legal>Тупиков Артём Дмитриевич</span>
+          <span><button type="button" data-open-privacy>Политика конфиденциальности</button> &nbsp;·&nbsp; © 2026 XRocket</span>
+        </div>
+        <div>Информация на сайте носит исключительно информационный характер и не является публичной офертой, определяемой положениями ст. 437 ГК РФ.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky CTA -->
+  <div class="mobile-sticky-cta" id="mobileStickyCta">
+    <button type="button" class="btn btn-primary" data-open-quiz>Рассчитать стоимость</button>
+  </div>
+
+  <!-- 4-Step Quiz Modal -->
+  <div class="modal-backdrop" id="quizModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="quizTitle">
+    <div class="quiz-modal">
+      <button type="button" class="modal-close" id="quizClose" aria-label="Закрыть расчёт">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+
+      <div class="quiz-progress-meta" id="quizTitle">Шаг 1 из 4</div>
+      <div class="quiz-progress-track"><div class="quiz-progress-fill"></div></div>
+
+      <div class="quiz-step is-active">
+        <h3>Какая у вас сфера бизнеса?</h3>
+        <div class="quiz-options">
+          <button type="button" class="quiz-option" data-group="niche" data-value="Недвижимость / Стройка">Недвижимость и стройка</button>
+          <button type="button" class="quiz-option" data-group="niche" data-value="Онлайн-образование / Эксперт">Онлайн-образование и экспертный блог</button>
+          <button type="button" class="quiz-option" data-group="niche" data-value="B2B / Спецтехника / Услуги">B2B, спецтехника, консалтинг</button>
+          <button type="button" class="quiz-option" data-group="niche" data-value="Медицина / Бьюти">Медицина и бьюти</button>
+          <button type="button" class="quiz-option" data-group="niche" data-value="Другая ниша">Другая ниша</button>
+        </div>
+        <input type="text" class="quiz-custom-input" id="customNicheInput" placeholder="Укажите вашу нишу (необязательно)">
+      </div>
+
+      <div class="quiz-step">
+        <h3>Сколько видео в месяц планируете публиковать?</h3>
+        <div class="quiz-options">
+          <button type="button" class="quiz-option" data-group="tariff" data-value="20 видео — 130 000 ₽" data-price="130 000 ₽" data-unit="За наличный расчёт (безнал +7% — 139 000 ₽)"><span>20 видео (старт)</span><strong class="tabular">130 000 ₽</strong></button>
+          <button type="button" class="quiz-option is-selected" data-group="tariff" data-value="30 видео — 180 000 ₽" data-price="180 000 ₽" data-unit="За наличный расчёт (безнал +7% — 193 500 ₽)"><span>30 видео (оптимальный)</span><strong class="tabular">180 000 ₽</strong></button>
+          <button type="button" class="quiz-option" data-group="tariff" data-value="40 видео — 220 000 ₽" data-price="220 000 ₽" data-unit="За наличный расчёт (безнал +7% — 236 500 ₽)"><span>40 видео (усиленный рост)</span><strong class="tabular">220 000 ₽</strong></button>
+          <button type="button" class="quiz-option" data-group="tariff" data-value="50 видео — 265 000 ₽" data-price="265 000 ₽" data-unit="За наличный расчёт (безнал +7% — 285 000 ₽)"><span>50 видео (максимум охватов)</span><strong class="tabular">265 000 ₽</strong></button>
+        </div>
+      </div>
+
+      <div class="quiz-step">
+        <h3>На какие площадки планируете выкладывать ролики?</h3>
+        <p style="font-size:0.88rem; margin:-10px 0 16px;">Можно выбрать несколько вариантов</p>
+        <div class="quiz-options">
+          <button type="button" class="quiz-option" data-group="platforms" data-value="Instagram Reels">Instagram Reels</button>
+          <button type="button" class="quiz-option" data-group="platforms" data-value="YouTube Shorts">YouTube Shorts</button>
+          <button type="button" class="quiz-option" data-group="platforms" data-value="VK Клипы">VK Клипы</button>
+          <button type="button" class="quiz-option" data-group="platforms" data-value="Telegram">Telegram</button>
+        </div>
+      </div>
+
+      <div class="quiz-step">
+        <h3>Что сейчас тормозит запуск видеоконтента больше всего?</h3>
+        <div class="quiz-options">
+          <button type="button" class="quiz-option" data-group="blocker" data-value="Нет времени на съёмки">Нет времени на постоянные съёмки</button>
+          <button type="button" class="quiz-option" data-group="blocker" data-value="Не хочу сниматься сам">Не хочу сниматься на камеру самостоятельно</button>
+          <button type="button" class="quiz-option" data-group="blocker" data-value="Нет идей и сценариев">Не знаю, о чём снимать и как писать сценарии</button>
+          <button type="button" class="quiz-option" data-group="blocker" data-value="Нужна система под ключ">Нужна регулярность и готовая команда под ключ</button>
+        </div>
+      </div>
+
+      <div class="quiz-step">
+        <h3>Ваш расчёт готов</h3>
+        <div class="quiz-result-box">
+          <div style="font-size:0.86rem; color:var(--ink-secondary);" id="quizResultTariff">30 видео — 180 000 ₽</div>
+          <div class="quiz-result-price tabular" id="quizResultPrice">180 000 ₽</div>
+          <div style="font-size:0.86rem; color:var(--ink-secondary);" id="quizResultUnit">За наличный расчёт (безнал +7% — 193 500 ₽)</div>
+        </div>
+
+        <a href="#" id="quizSendTg" class="btn btn-primary" style="width:100%;" target="_blank" rel="noopener noreferrer">Отправить расчёт в Telegram</a>
+
+        <div class="quiz-bonus-box">
+          <div>
+            <strong>Ваш бонус: «Памятка по Reels 2026»</strong>
+            <span>Алгоритмы, Trial Reels и правила AI-маркировки (PDF)</span>
+          </div>
+          <a href="assets/docs/xrocket-reels-guide-2026.pdf" id="quizDownloadPdf" class="btn btn-secondary btn-sm" download>Скачать PDF</a>
+        </div>
+      </div>
+
+      <div class="quiz-nav" id="quizNav">
+        <button type="button" class="btn btn-ghost btn-sm" id="quizPrev">Назад</button>
+        <button type="button" class="btn btn-primary btn-sm" id="quizNext" disabled>Далее</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Privacy Modal -->
+  <div class="modal-backdrop" id="privacyModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="privacyTitle">
+    <div class="quiz-modal">
+      <button type="button" class="modal-close" id="privacyClose" aria-label="Закрыть">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <h3 id="privacyTitle" style="font-size:1.25rem; margin-bottom:16px; padding-right:36px;">Политика конфиденциальности</h3>
+      <p style="margin-bottom:12px;">Настоящая Политика определяет порядок обработки данных пользователей сайта XRocket в соответствии с ФЗ РФ № 152-ФЗ «О персональных данных».</p>
+      <p style="margin-bottom:12px;"><strong style="color:var(--ink-primary);">1. Оператор:</strong> <span data-config-legal>Тупиков Артём Дмитриевич</span>. Email: <a href="mailto:ip_artemtupikov19@bk.ru" data-config-email style="text-decoration:underline;color:var(--ink-primary);">ip_artemtupikov19@bk.ru</a>.</p>
+      <p style="margin-bottom:12px;"><strong style="color:var(--ink-primary);">2. Данные:</strong> обрабатываются только сведения, которые пользователь добровольно указывает в форме заявки или передаёт в Telegram (имя, телефон/Telegram, комментарий).</p>
+      <p><strong style="color:var(--ink-primary);">3. Цель:</strong> расчёт стоимости услуг и обратная связь. Для удаления данных напишите на почту оператора.</p>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
